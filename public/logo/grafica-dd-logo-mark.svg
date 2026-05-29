@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" fill="none">
+  
+  <defs>
+    
+  </defs>
+  
+  <g transform="translate(80,80)">
+    <polygon class="ring c" points="0,-60 60,0 0,60 -60,0"></polygon>
+  </g>
+  <g transform="translate(180,80)">
+    <polygon class="ring m" points="0,-60 60,0 0,60 -60,0"></polygon>
+  </g>
+  <g transform="translate(280,80)">
+    <polygon class="ring y" points="0,-60 60,0 0,60 -60,0"></polygon>
+  </g>
+  <g transform="translate(380,80)">
+    <polygon class="ring k" points="0,-60 60,0 0,60 -60,0"></polygon>
+  </g>
+</svg>

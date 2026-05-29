@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" fill="none">
+  <defs>
+    
+  </defs>
+  <g transform="translate(180,40)">
+    <g transform="translate(40,70)"><polygon class="ring c" points="0,-65 65,0 0,65 -65,0"></polygon></g>
+    <g transform="translate(140,70)"><polygon class="ring m" points="0,-65 65,0 0,65 -65,0"></polygon></g>
+    <g transform="translate(240,70)"><polygon class="ring y" points="0,-65 65,0 0,65 -65,0"></polygon></g>
+    <g transform="translate(340,70)"><polygon class="ring k" points="0,-65 65,0 0,65 -65,0"></polygon></g>
+  </g>
+  <text class="word" x="360" y="240" text-anchor="middle">Gráfica D&amp;D</text>
+  <text class="tag" x="360" y="280" text-anchor="middle">Serviços gráficos em geral</text>
+</svg>
